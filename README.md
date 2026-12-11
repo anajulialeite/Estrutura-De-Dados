@@ -1,6 +1,7 @@
 # Estrutura de dados
 
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" align="left" width="70"/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" align="left" width="70"/>
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" alt="icon" align="center" width="70"/>
 
